@@ -30,6 +30,24 @@ Designed as a **portfolio-ready frontend project** showcasing real-world Canvas 
 
 ---
 
+## 🌐 Live Demo
+<p align="center">
+  <a href="https://codehuntersharath.github.io/Advanced-Drawing-App-JavaScript-Canvas-Project">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-blue" />
+  </a>
+  <a href="https://youtu.be/S2ASPyW91bc">
+    <img src="https://img.shields.io/badge/🎥%20YouTube-Tutorial-red" />
+  </a>
+  <a href="https://github.com/codehuntersharath/Advanced-Drawing-App-JavaScript-Canvas-Project/stargazers">
+    <img src="https://img.shields.io/badge/⭐%20Star-Repo-yellow" />
+  </a>
+</p>
+
+🚀 Try the application live here:  
+👉 **https://codehuntersharath.github.io/Advanced-Drawing-App-JavaScript-Canvas-Project/**
+
+---
+
 ## 🎥 Full Video Tutorial
 Learn how this project is built step-by-step on YouTube:  
 
@@ -156,3 +174,4 @@ This project is created for **educational purposes**.
 ---
 
 **Built with ❤️ by Sharathchandar K**
+
